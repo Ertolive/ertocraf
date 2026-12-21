@@ -11,14 +11,15 @@ const MODLAR = [
     renk: '#8f0d1f',
     simge: 'sohbet',
     minecraft: '26.3', // Minecraft'ın sürümü
-    surum: '1.7.2',    // modun kendi güncelleme numarası
+    surum: '1.8.0',    // modun kendi güncelleme numarası
     yukleyici: 'Fabric',
-    boyut: '8 MB',
+    boyut: '9,5 MB',
     tarih: '2026-12-21',
     dosya: 'ErtoLive-Mod-Minecraft-26.3.jar',
     demo: true,
     ozellikler: [
       ['Vampir', 'Kan içer, yarasa sürüsüne dönüşür, hipnotize eder. Güneşte yanmamak için yüzüğünü tak.'],
+      ['Kan Açlığı', 'Vampirken gözlerin arada kapanıp açılır. 4 dakikada bir acıkırsın: ekranın iki yanından kan akar, görüşün bulanır. Birini ısırınca geçer.'],
       ['Kaya Dev', 'Shift ile 35 blok zıplar. Yere inince etrafındaki her şey yıkılır.'],
       ['Ağ Ustası', 'Ağ atıp binadan binaya sallanır, duvara tırmanır.'],
       ['Zift', 'Sırtından dokunaçlar çıkar, uzaktaki canlıyı yakalayıp kendine çeker.'],
