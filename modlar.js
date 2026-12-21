@@ -1,0 +1,34 @@
+/* ErtoCraft mod listesi.
+   Yeni mod eklemek için aşağıdaki { ... } bloğunu kopyala, bilgilerini değiştir, .jar dosyasını bu klasöre koy.
+   "id" yalnızca küçük harf, rakam ve tire olsun; mod sayfasının adresi olur. */
+const MODLAR = [
+  {
+    id: 'soyledigin-olur',
+    ad: 'Söylediğin Olur',
+    kisa: 'Sohbete Türkçe yaz, oyunda gerçek olsun.',
+    uzun: 'Komut ezberlemek yok. Oyunun sohbetine ne istediğini yaz, mod anlayıp anında yapsın: gökten altın yağsın, yanına araba insin, sırtından kanat çıksın.',
+    tur: 'Eğlence',
+    renk: '#8f0d1f',
+    simge: 'sohbet',
+    minecraft: '26.3', // Minecraft'ın sürümü
+    surum: '1.7.2',    // modun kendi güncelleme numarası
+    yukleyici: 'Fabric',
+    boyut: '8 MB',
+    tarih: '2026-12-21',
+    dosya: 'ErtoLive-Mod-Minecraft-26.3.jar',
+    demo: true,
+    ozellikler: [
+      ['Vampir', 'Kan içer, yarasa sürüsüne dönüşür, hipnotize eder. Güneşte yanmamak için yüzüğünü tak.'],
+      ['Kaya Dev', 'Shift ile 35 blok zıplar. Yere inince etrafındaki her şey yıkılır.'],
+      ['Ağ Ustası', 'Ağ atıp binadan binaya sallanır, duvara tırmanır.'],
+      ['Zift', 'Sırtından dokunaçlar çıkar, uzaktaki canlıyı yakalayıp kendine çeker.'],
+      ['Araçlar', 'Araba, motosiklet, kamyon ve uçak. Bin, sür, kornaya bas.'],
+      ['Zoom ve hareketler', 'V ile 40 kata kadar yakınlaş. 18 yeni yürüme ve durma animasyonu hep açık.']
+    ],
+    ornekler: [
+      ['elmas yağmuru yağsın', 'gökten elmas düşer'], ['5 araba ver', 'yanına beş araba iner'], ['uçak ver', 'binip uçurursun'],
+      ['vampir olayım', 'vampire dönüşürsün'], ['kaslı olayım', 'vücudun değişir'], ['inekler dev olsun', 'canlılar büyür']
+    ],
+    notlar: ['Tek oyunculu dünyalar için yapıldı.', 'Fabric API ayrıca gerekmez.', 'Kaya Dev blokları kırar. İstemezsen sohbete "yıkımı kapat" yaz.']
+  }
+];
