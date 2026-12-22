@@ -10,6 +10,7 @@ const MODLAR = [
     tur: 'Eğlence',
     renk: '#8f0d1f',
     simge: 'sohbet',
+    resim: 'soyledigin-olur.jpg', // kapak resmi (16:9). Bu satır olmazsa simge görünür
     minecraft: '26.3', // Minecraft'ın sürümü
     surum: '1.8.1',    // modun kendi güncelleme numarası
     yukleyici: 'Fabric',
